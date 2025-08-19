@@ -1,0 +1,15 @@
+**/out
+cmake-build-release
+cmake-build-debug
+build
+.cache
+.idea
+.vscode
+graphs
+cmake.local
+.direnv
+notes.txt
+*.local
+*.direnv
+.clangd
+notes

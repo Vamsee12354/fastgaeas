@@ -1,0 +1,11 @@
+--- a/app/window/terminal.cpp	2024-09-09 15:26:52.356120561 +0200
++++ b/app/window/terminal.cpp	2024-09-09 15:27:57.495475878 +0200
+@@ -21,2 +21,3 @@ int main() {
+ #include <signal.h>
++#include <string.h>
+ 
+@@ -95,3 +96,3 @@ void sig_handler(int s) {
+   cout << endl;
+-  cout << string("SIGNAL (%d): %s",s,sys_siglist[s]) << endl;
++  cout << string("SIGNAL (%d): %s",s,strsignal(s)) << endl;
+   terminate_child_process();
